@@ -1,0 +1,1 @@
+{"name":"Local: BFS_travels","url":"/home/mim-mozahid/Desktop/Algorithm/module_02/BFS_travels.cpp","tests":[{"id":1757349471951,"input":"7 7\n0 1\n1 3\n1 4\n3 2\n4 6\n3 5\n4 5\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/mim-mozahid/Desktop/Algorithm/module_02/BFS_travels.cpp","group":"local","local":true}

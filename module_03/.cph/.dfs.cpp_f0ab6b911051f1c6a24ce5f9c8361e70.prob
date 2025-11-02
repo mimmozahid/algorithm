@@ -1,0 +1,1 @@
+{"name":"Local: dfs","url":"/media/mim-mozahid/New Volume/c||c++/Algorithm/module_03/dfs.cpp","tests":[{"id":1757580129528,"input":"7 7\n0 2\n2 4\n0 1\n1 5\n1 3\n0 3\n3 6\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/media/mim-mozahid/New Volume/c||c++/Algorithm/module_03/dfs.cpp","group":"local","local":true}
